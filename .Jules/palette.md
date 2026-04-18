@@ -21,3 +21,7 @@
 ## 2026-01-28 - [Interactive Profile Navigation & Feedback]
 **Learning:** In technical portfolios (GitHub READMEs), users expect headings (e.g., project titles) to be clickable. Additionally, providing hover feedback via `title` attributes on skill icons significantly improves the desktop browsing experience. Functional links for contact info (like `mailto:`) are essential for conversion.
 **Action:** Always wrap project titles in links to their demos, add `title` tooltips to skill icons, and ensure all email addresses are clickable `mailto:` links.
+
+## 2026-01-28 - [Professional Rebranding & Grid Layouts]
+**Learning:** Using professional section terminology (e.g., 'Professional Profile') and structured HTML grids (2x2 tables) for technical expertise creates a high-impact, authoritative tone. Consistent theming (e.g., 'onedark') across dynamic metrics (stats, trophies) unifies the visual identity of the profile.
+**Action:** Transition away from 'About Me' to 'Professional Profile' and use HTML tables for complex skill layouts to ensure cross-platform rendering stability.
