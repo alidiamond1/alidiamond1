@@ -266,3 +266,7 @@ I'm a full-stack developer, which means I can bridge the gap between user experi
     <img src="https://img.shields.io/badge/-Back%20to%20Top-lightgrey?style=flat-square&logo=git&logoColor=white" alt="Back to Top"/>
   </a>
 </div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=alidiamond1&label=PROFILE+VIEWS&style=flat-square&color=F7A11B" alt="Profile Views Counter" />
+</div>
