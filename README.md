@@ -262,7 +262,13 @@ I'm a full-stack developer, which means I can bridge the gap between user experi
 <br />
 
 <div align="center">
-  <a href="#top">
-    <img src="https://img.shields.io/badge/-Back%20to%20Top-lightgrey?style=flat-square&logo=git&logoColor=white" alt="Back to Top"/>
+  <a href="#top" aria-label="Back to Top" title="Back to Top">
+    <img src="https://img.shields.io/badge/-Back%20to%20Top-F7A11B?style=flat-square&logo=github&logoColor=white" alt=""/>
   </a>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=alidiamond1&label=PROFILE+VIEWS&style=flat-square&color=F7A11B" alt="Profile Views" />
 </div>
