@@ -25,3 +25,7 @@
 ## 2026-01-28 - [Professional Rebranding & Grid Layouts]
 **Learning:** Using professional section terminology (e.g., 'Professional Profile') and structured HTML grids (2x2 tables) for technical expertise creates a high-impact, authoritative tone. Consistent theming (e.g., 'onedark') across dynamic metrics (stats, trophies) unifies the visual identity of the profile.
 **Action:** Transition away from 'About Me' to 'Professional Profile' and use HTML tables for complex skill layouts to ensure cross-platform rendering stability.
+
+## 2026-04-20 - [Thematic Consistency in Utility Badges]
+**Learning:** Aligning utility badges (like 'Back to Top' and visitor counters) with the profile's brand accent color (F7A11B) and using platform-native logos (github) instead of generic ones (git) creates a more cohesive and professional visual identity. Additionally, adding aria-labels and titles to navigation badges ensures they are accessible and provide clear hover feedback.
+**Action:** When adding or updating utility elements in a profile README, always check for brand consistency in colors and iconography, and ensure high accessibility through descriptive attributes.
