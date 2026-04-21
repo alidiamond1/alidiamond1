@@ -25,3 +25,7 @@
 ## 2026-01-28 - [Professional Rebranding & Grid Layouts]
 **Learning:** Using professional section terminology (e.g., 'Professional Profile') and structured HTML grids (2x2 tables) for technical expertise creates a high-impact, authoritative tone. Consistent theming (e.g., 'onedark') across dynamic metrics (stats, trophies) unifies the visual identity of the profile.
 **Action:** Transition away from 'About Me' to 'Professional Profile' and use HTML tables for complex skill layouts to ensure cross-platform rendering stability.
+
+## 2026-04-21 - [Annual Profile Refresh & Brand Consistency]
+**Learning:** Annual profile updates provide an opportunity to reinforce brand identity. Aligning utility elements (like 'Back to Top' badges and visitor counters) with the profile's primary accent color (F7A11B) creates a more cohesive and professional visual experience.
+**Action:** When performing annual updates, audit all UI elements for color consistency with the main brand palette.
