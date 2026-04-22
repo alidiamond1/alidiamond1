@@ -25,3 +25,7 @@
 ## 2026-01-28 - [Professional Rebranding & Grid Layouts]
 **Learning:** Using professional section terminology (e.g., 'Professional Profile') and structured HTML grids (2x2 tables) for technical expertise creates a high-impact, authoritative tone. Consistent theming (e.g., 'onedark') across dynamic metrics (stats, trophies) unifies the visual identity of the profile.
 **Action:** Transition away from 'About Me' to 'Professional Profile' and use HTML tables for complex skill layouts to ensure cross-platform rendering stability.
+
+## 2026-01-29 - [Branded Accessible Utility Badges]
+**Learning:** Utility navigation (like 'Back to Top') in GitHub profiles is often an afterthought. Refactoring these into branded badges that use `aria-label`, consistent accent colors (#F7A11B), and platform-native iconography (GitHub logo) enhances both the visual polish and the accessibility of the profile navigation.
+**Action:** Standardize utility links into branded, accessible badges to maintain visual hierarchy and improve screen reader support.
