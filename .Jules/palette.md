@@ -25,3 +25,7 @@
 ## 2026-01-28 - [Professional Rebranding & Grid Layouts]
 **Learning:** Using professional section terminology (e.g., 'Professional Profile') and structured HTML grids (2x2 tables) for technical expertise creates a high-impact, authoritative tone. Consistent theming (e.g., 'onedark') across dynamic metrics (stats, trophies) unifies the visual identity of the profile.
 **Action:** Transition away from 'About Me' to 'Professional Profile' and use HTML tables for complex skill layouts to ensure cross-platform rendering stability.
+
+## 2026-01-28 - [SVG Truncation & Utility Badge Accessibility]
+**Learning:** Dynamic SVG generators (like 'readme-typing-svg') often have a default width that may truncate updated or longer text strings. Additionally, utility badges like 'Back to Top' are often implemented as just images; adding `aria-label` and `title` attributes ensures they are accessible to screen readers and mouse-over users respectively.
+**Action:** Always verify SVG width after content updates and ensure all image-based utility links have descriptive accessibility attributes.
