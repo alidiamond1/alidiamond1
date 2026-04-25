@@ -1,7 +1,7 @@
 <a name="top"></a>
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=F7A11B&background=FF000000&center=true&vCenter=true&random=false&width=600&lines=Ali+Nor+Abdulle;FullStack+Developer;Software+Engineer;AI+%26+ML+Enthusiast" alt="Ali Nor Abdulle - FullStack Developer & Software Engineer" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=F7A11B&background=FF000000&center=true&vCenter=true&random=false&width=600&lines=Ali+Nor+Abdulle;FullStack+Developer;Software+Engineer;AI+%26+ML+Enthusiast;Building+in+2026" alt="Ali Nor Abdulle - FullStack Developer & Software Engineer - Building in 2026" />
   </a>
 </h1>
 
@@ -262,7 +262,11 @@ I'm a full-stack developer, which means I can bridge the gap between user experi
 <br />
 
 <div align="center">
-  <a href="#top">
-    <img src="https://img.shields.io/badge/-Back%20to%20Top-lightgrey?style=flat-square&logo=git&logoColor=white" alt="Back to Top"/>
+  <a href="#top" aria-label="Back to Top">
+    <img src="https://img.shields.io/badge/-Back%20to%20Top-F7A11B?style=flat-square&logo=github&logoColor=white" alt="" />
   </a>
+</div>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=alidiamond1&color=F7A11B&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views Counter" />
 </div>

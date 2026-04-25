@@ -25,3 +25,7 @@
 ## 2026-01-28 - [Professional Rebranding & Grid Layouts]
 **Learning:** Using professional section terminology (e.g., 'Professional Profile') and structured HTML grids (2x2 tables) for technical expertise creates a high-impact, authoritative tone. Consistent theming (e.g., 'onedark') across dynamic metrics (stats, trophies) unifies the visual identity of the profile.
 **Action:** Transition away from 'About Me' to 'Professional Profile' and use HTML tables for complex skill layouts to ensure cross-platform rendering stability.
+
+## 2026-04-25 - [Icon-Only Navigation Accessibility]
+**Learning:** When using icon-only buttons or links (like "Back to Top"), adding an `aria-label` to the container is critical for accessibility. However, the nested image should have an empty `alt` attribute (`alt=""`) to prevent screen readers from announcing redundant information or the filename, which clutters the experience.
+**Action:** Always combine `aria-label` on the wrapper link with `alt=""` on the internal image for icon-only navigation elements.
